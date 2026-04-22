@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bk7pxnsr2hoem"]
+
+[ext_resource type="Script" uid="uid://dc8f4hqvrdg36" path="res://scence/bg.gd" id="1_36ycx"]
+[ext_resource type="Texture2D" uid="uid://pa62sfoib4kr" path="res://Ancient Forest 1.6/Background/Deep Forest/Background 5.png" id="1_iq1of"]
+[ext_resource type="Texture2D" uid="uid://qhaseatuio" path="res://Ancient Forest 1.6/Background/Deep Forest/Background 4.png" id="2_36ycx"]
+[ext_resource type="Texture2D" uid="uid://b4g055jeydasp" path="res://Ancient Forest 1.6/Background/Deep Forest/Background 2.png" id="3_plmvg"]
+[ext_resource type="Texture2D" uid="uid://d15ys0a7sl4nx" path="res://Ancient Forest 1.6/Background/Deep Forest/Background 1.png" id="4_7sudn"]
+
+[node name="bg" type="ParallaxBackground" unique_id=378680553]
+script = ExtResource("1_36ycx")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1922127261]
+motion_mirroring = Vector2(1153.49, 0)
+
+[node name="Background5" type="Sprite2D" parent="ParallaxLayer" unique_id=209496849]
+position = Vector2(578.00006, 323)
+scale = Vector2(2.7572114, 2.5078125)
+texture = ExtResource("1_iq1of")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=219653051]
+motion_mirroring = Vector2(1160.17, 0)
+
+[node name="Background4" type="Sprite2D" parent="ParallaxLayer2" unique_id=830286111]
+position = Vector2(577.5, 327.5)
+scale = Vector2(2.7572114, 2.4726563)
+texture = ExtResource("2_36ycx")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=788644542]
+motion_mirroring = Vector2(1153.95, 0)
+
+[node name="Background2" type="Sprite2D" parent="ParallaxLayer3" unique_id=151179432]
+position = Vector2(587, 323)
+scale = Vector2(2.7740383, 2.519231)
+texture = ExtResource("3_plmvg")
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=2052067896]
+motion_mirroring = Vector2(1153.29, 0)
+
+[node name="Background1" type="Sprite2D" parent="ParallaxLayer4" unique_id=1105083951]
+position = Vector2(577.5, 484)
+scale = Vector2(2.7716346, 1.265625)
+texture = ExtResource("4_7sudn")
