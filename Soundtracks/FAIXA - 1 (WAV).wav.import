@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bys4ndhnpoul7"
+path="res://.godot/imported/FAIXA - 1 (WAV).wav-255d41c4cf35c50f888350c9dd3682c4.sample"
+
+[deps]
+
+source_file="res://Soundtracks/FAIXA - 1 (WAV).wav"
+dest_files=["res://.godot/imported/FAIXA - 1 (WAV).wav-255d41c4cf35c50f888350c9dd3682c4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
